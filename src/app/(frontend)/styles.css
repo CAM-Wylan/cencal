@@ -266,6 +266,17 @@ address {
   line-height: 1.45;
   max-width: 42ch;
 }
+@media (min-width: 1000px) and (min-aspect-ratio: 5/4) {
+  .hero__text {
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+  }
+  .hero__text p {
+    flex: 0 1 25ch;
+    margin-top: 0.5em;
+  }
+}
 .layers {
   position: relative;
   z-index: 2;
